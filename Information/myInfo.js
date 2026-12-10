@@ -149,6 +149,14 @@ export const myInfo = {
         BlogHeading: "Blogs",
         BlogList: [
             {
+                BlogName: "Goodbye, Roving Tabindex Code: Meet the HTML focusgroup Attribute",
+                BlogSlug: "goodbye-roving-tabindex-code-meet-the-html-focusgroup-attribute",
+                BlogDescription: "How the experimental HTML focusgroup attribute replaces custom roving tabindex code for accessible keyboard navigation.",
+                BlogTags: "Accessibility, HTML, Frontend Engineering",
+                BlogLink: "https://medium.com/@sujithg1999/goodbye-roving-tabindex-code-meet-the-html-focusgroup-attribute-496d2b6a602d",
+                alt: 'medium-link-6',
+            },
+            {
                 BlogName: "Setting Up Sitespeed.io for Real Performance Testing",
                 BlogSlug: "setting-up-sitespeed-io-for-real-performance-testing",
                 BlogDescription: "Why Lighthouse alone can mislead, and how to set up Sitespeed.io with Podman and GitHub Actions for real browser performance testing.",
